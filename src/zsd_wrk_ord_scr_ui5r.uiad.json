@@ -1,0 +1,35 @@
+{
+  "formatVersion": "2",
+  "header": {
+    "description": "An SAP Fiori application.",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "generalInformation": {
+    "appType": "ui5",
+    "catalogId": "SAP_TC_UI5_REPO_UIAD",
+    "targetMappingTitle": "Work Order (Scrap)"
+  },
+  "ui5AppDetails": {
+    "appId": "zsdwrkordscr"
+  },
+  "navigation": {
+    "targetMappingId": "ZSD_WRK_ORD_SCR_UI5R_TM",
+    "semanticObject": "zsd_wrk_ord_scr",
+    "action": "Display",
+    "desktop": true,
+    "tablet": true,
+    "phone": true
+  },
+  "tiles": [
+    {
+      "id": "ZSD_WRK_ORD_SCR_UI5R_AL",
+      "tileType": "static",
+      "isDefault": true,
+      "standard": {
+        "title": "Work Order (Scrap)",
+        "icon": "sap-icon://inventory"
+      }
+    }
+  ]
+}

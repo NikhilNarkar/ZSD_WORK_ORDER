@@ -1,0 +1,7 @@
+@EndUserText.label: 'Service Definition for WORK ORDER SCRAP'
+@ObjectModel.leadingEntity.name: 'ZI_WORK_ORD_SCRP'
+define service ZSD_WORK_ORD_SCRP {
+  expose ZC_WORK_ORD_SCRP;
+  expose ZI_WORK_ORD_SCRP      as Header;
+  expose ZI_WORK_ORD_ITEM_SCRP as Item;
+}

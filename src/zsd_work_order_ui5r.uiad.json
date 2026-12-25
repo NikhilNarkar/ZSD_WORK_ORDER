@@ -1,0 +1,35 @@
+{
+  "formatVersion": "2",
+  "header": {
+    "description": "An SAP Fiori application.",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "generalInformation": {
+    "appType": "ui5",
+    "catalogId": "SAP_TC_UI5_REPO_UIAD",
+    "targetMappingTitle": "Work Order"
+  },
+  "ui5AppDetails": {
+    "appId": "zsdworkorder"
+  },
+  "navigation": {
+    "targetMappingId": "ZSD_WORK_ORDER_UI5R_TM",
+    "semanticObject": "zsd_work_order",
+    "action": "Display",
+    "desktop": true,
+    "tablet": true,
+    "phone": true
+  },
+  "tiles": [
+    {
+      "id": "ZSD_WORK_ORDER_UI5R_AL",
+      "tileType": "static",
+      "isDefault": true,
+      "standard": {
+        "title": "Work Order",
+        "icon": "sap-icon://order-status"
+      }
+    }
+  ]
+}

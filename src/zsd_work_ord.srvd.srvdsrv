@@ -1,0 +1,7 @@
+@EndUserText.label: 'Service Definition for WORK ORDER'
+@ObjectModel.leadingEntity.name: 'ZI_WORK_ORD'
+define service ZSD_WORK_ORD {
+  expose ZC_WORK_ORD;
+  expose ZI_WORK_ORD      as Header;
+  expose ZI_WORK_ORD_ITEM as Item;
+}

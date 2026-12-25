@@ -1,0 +1,18 @@
+managed implementation in class zbp_i_work_ord_scrp unique;
+strict ( 2 );
+
+define behavior for zi_work_ord_scrp alias zi_work_ord_scrp_doc
+with unmanaged save
+lock master
+authorization master ( global ) // <--- CHANGED THIS TO GLOBAL
+//etag master <field_name>
+{
+//  action ZPRINT result [1] $self;
+  update;
+  field ( readonly ) SalesOrder;
+
+  mapping for zdb_work_ord_scr {
+    SalesOrder = salesorder;
+
+  }
+}
